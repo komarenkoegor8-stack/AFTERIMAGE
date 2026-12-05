@@ -4,6 +4,18 @@ AFTERIMAGE is an experimental native Windows application for observing process, 
 
 The project is under active development. Treat it as a prototype: collection coverage depends on operating-system permissions and watcher health, and the UI and data model may change.
 
+## Screenshots
+
+Captured from the running Windows application:
+
+### Settings
+
+![AFTERIMAGE settings screen](docs/screenshots/settings.jpg)
+
+### Timeline and replay
+
+![AFTERIMAGE timeline and replay screen](docs/screenshots/timeline.jpg)
+
 ## Features
 
 - **Processes:** discover running processes, track start/exit and PID reuse, and show parent PID, executable path when available, CPU, and memory.
