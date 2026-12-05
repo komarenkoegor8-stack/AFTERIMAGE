@@ -1,0 +1,13 @@
+[package]
+name = "afterimage-collectors"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+afterimage-core = { path = "../afterimage-core" }
+afterimage-platform = { path = "../afterimage-platform" }
+tokio = { version = "1.48.0", features = ["rt", "time", "sync", "macros"] }
+tokio-util = { version = "0.7.16", features = ["rt"] }
+
+notify-debouncer-full.workspace = true

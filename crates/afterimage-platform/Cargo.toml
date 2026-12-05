@@ -1,0 +1,12 @@
+[package]
+name = "afterimage-platform"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+afterimage-core = { path = "../afterimage-core" }
+sysinfo = "0.40.5"
+
+[target."cfg(windows)".dependencies]
+windows = { version = "0.62.2", features = ["Win32_NetworkManagement_IpHelper", "Win32_Networking_WinSock"] }
