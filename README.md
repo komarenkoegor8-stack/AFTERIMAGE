@@ -12,9 +12,9 @@ Captured from the running Windows application:
 
 ![AFTERIMAGE settings screen](docs/screenshots/settings.jpg)
 
-### Timeline and replay
+### Live Map
 
-![AFTERIMAGE timeline and replay screen](docs/screenshots/timeline.jpg)
+![AFTERIMAGE Live Map network overview](docs/screenshots/network-map.jpg)
 
 ## Features
 
